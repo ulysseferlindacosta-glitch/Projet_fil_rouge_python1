@@ -63,3 +63,22 @@ def ajouter_etudiant():
     etudiants.append(etudiant)
     print("Étudiant ajouté avec succès :")
     afficher_etudiant(etudiant)
+
+
+def afficher_etudiants():
+    if len(etudiants) == 0:
+        print("Aucun étudiant enregistré.")
+        return
+    print("Nombre total d'étudiants :", len(etudiants))
+    for etudiant in etudiants:
+        afficher_etudiant(etudiant)
+
+
+def rechercher_etudiant():
+    matricule = input("Matricule à rechercher : ").strip().upper()
+    etudiant = trouver_etudiant(matricule)
+    if etudiant is None:
+        print("Étudiant introuvable.")
+    else:
+        print("Étudiant trouvé :")
+        afficher_etudiant(etudiant)
