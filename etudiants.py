@@ -65,6 +65,14 @@ def ajouter_etudiant():
     afficher_etudiant(etudiant)
 
 
+def ajouter_plusieurs_etudiants():
+    while True:
+        ajouter_etudiant()
+        reponse = input("Ajouter un autre étudiant ? (o/n) : ").strip().lower()
+        if reponse != "o" and reponse != "oui":
+            break
+
+
 def afficher_etudiants():
     if len(etudiants) == 0:
         print("Aucun étudiant enregistré.")
@@ -72,6 +80,26 @@ def afficher_etudiants():
     print("Nombre total d'étudiants :", len(etudiants))
     for etudiant in etudiants:
         afficher_etudiant(etudiant)
+
+
+def afficher_nombre_etudiants():
+    print("Nombre total d'étudiants :", len(etudiants))
+
+
+def afficher_par_indice():
+    if len(etudiants) == 0:
+        print("Aucun étudiant enregistré.")
+        return
+    print("Indice entre 0 et", len(etudiants) - 1)
+    texte = input("Indice : ").strip()
+    if texte.isdigit() == False:
+        print("Erreur : indice invalide.")
+        return
+    indice = int(texte)
+    if indice < 0 or indice >= len(etudiants):
+        print("Erreur : indice invalide.")
+        return
+    afficher_etudiant(etudiants[indice])
 
 
 def rechercher_etudiant():
@@ -82,3 +110,31 @@ def rechercher_etudiant():
     else:
         print("Étudiant trouvé :")
         afficher_etudiant(etudiant)
+
+
+def verifier_appartenance():
+    matricule = input("Matricule à vérifier : ").strip().upper()
+    if trouver_etudiant(matricule) is None:
+        print("Cet étudiant n'est pas dans la liste.")
+    else:
+        print("Cet étudiant est dans la liste.")
+
+
+def trier_etudiants():
+    if len(etudiants) == 0:
+        print("Aucun étudiant enregistré.")
+        return
+    print("Trier par : 1.Matricule 2.Nom 3.Âge 4.Filière")
+    choix = input("Votre choix : ").strip()
+    if choix == "1":
+        etudiants.sort(key=lambda e: e["matricule"])
+    elif choix == "2":
+        etudiants.sort(key=lambda e: e["nom"])
+    elif choix == "3":
+        etudiants.sort(key=lambda e: e["age"])
+    elif choix == "4":
+        etudiants.sort(key=lambda e: e["filiere"])
+    else:
+        print("Choix invalide.")
+        return
+    afficher_etudiants()
