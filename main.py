@@ -9,7 +9,7 @@ from etudiants import (
     verifier_appartenance,
 )
 from menu import afficher_menu, afficher_sous_menu_affichage
-from notes import saisir_notes
+from notes import generer_bulletin, saisir_notes
 
 
 def gerer_affichage():
@@ -49,7 +49,7 @@ def main():
         elif choix == "4":
             saisir_notes()
         elif choix == "5":
-            print("Fonctionnalité à venir.")
+            generer_bulletin()
         elif choix == "6":
             print("Fonctionnalité à venir.")
         elif choix == "7":

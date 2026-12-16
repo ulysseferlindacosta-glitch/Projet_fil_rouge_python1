@@ -34,3 +34,38 @@ def saisir_notes():
     etudiant["notes"] = notes
     print("Notes enregistrées.")
     print("Moyenne :", calculer_moyenne(notes))
+
+
+def generer_bulletin():
+    matricule = input("Matricule de l'étudiant : ").strip().upper()
+    etudiant = trouver_etudiant(matricule)
+    if etudiant is None:
+        print("Étudiant introuvable.")
+        return
+    if len(etudiant["notes"]) == 0:
+        print("Aucune note enregistrée pour cet étudiant.")
+        return
+
+    moyenne_generale = calculer_moyenne(etudiant["notes"])
+    if moyenne_generale >= 10:
+        decision = "ADMIS"
+    else:
+        decision = "AJOURNÉ"
+
+    print("=" * 50)
+    print("BULLETIN DE NOTES")
+    print("=" * 50)
+    print("Matricule :", etudiant["matricule"])
+    print("Nom :", etudiant["nom"])
+    print("Prénom :", etudiant["prenom"])
+    print("Âge :", etudiant["age"])
+    print("Filière :", etudiant["filiere"])
+    print("-" * 50)
+    print("Matières                 Notes")
+    print("-" * 50)
+    for matiere in MATIERES:
+        print(matiere, ":", etudiant["notes"][matiere])
+    print("-" * 50)
+    print("Moyenne générale :", moyenne_generale)
+    print("Décision :", decision)
+    print("=" * 50)
