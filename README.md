@@ -82,7 +82,7 @@ Les images ci-dessous correspondent aux emplacements pr?vus pour les captures d'
 
 ![G?n?ration du bulletin](captures/bulletin.png)
 
-### Affichage de la d?cision ADMIS / AJOURN?
+### Affichage de la décision ADMIS / AJOURN?
 
 ![Affichage de la d?cision ADMIS / AJOURN?](captures/decision_admis_ajourne.png)
 
