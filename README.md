@@ -1,97 +1,75 @@
-# Gestion des étudiants
+# Gestion des ?tudiants
 
-## 1. Présentation du projet
+## 1. Pr?sentation
 
-**Nom du projet :** Gestion des étudiants
+Ce projet est une petite application en Python que j'ai r?alis?e dans le cadre du Projet Fil Rouge Python 1.
 
-Ce projet est une application console écrite en Python. Elle permet de gérer une liste d'étudiants, de saisir leurs notes, de calculer leur moyenne générale et de générer un bulletin avec une décision finale.
+Elle permet de g?rer une classe d'?tudiants. Avec ce programme, on peut enregistrer des ?tudiants, garder leurs informations, saisir leurs notes, calculer leurs moyennes et voir les r?sultats de la classe.
 
-L'application est organisée en plusieurs modules afin de séparer les responsabilités : le menu, la gestion des étudiants, la gestion des notes et les calculs statistiques.
+## 2. Les fonctionnalit?s
 
-## 2. Technologies utilisées
+Le programme permet de faire les actions suivantes :
 
-- **Python** : langage principal de l'application.
-- **Git** : gestion des versions et historique des modifications.
-- **GitHub** : hébergement du dépôt et publication des commits.
-- **Visual Studio Code** : éditeur de code utilisé pour le développement.
+- Ajouter un ?tudiant.
+- Afficher la liste des ?tudiants.
+- Rechercher un ?tudiant avec son matricule.
+- G?rer les fili?res (GELO, SRT, DevWeb).
+- G?rer les listes d'?tudiants (nombre, affichage par indice, v?rification, tri).
+- Enregistrer les notes d'un ?tudiant.
+- Calculer la moyenne d'un ?tudiant.
+- G?n?rer le bulletin d'un ?tudiant avec la d?cision (admis ou ajourn?).
+- Afficher les statistiques de la classe.
 
-## 3. Structure du projet
+## 3. Les fichiers du projet
 
-- `main.py` : point d'entrée de l'application. Il lance le programme, affiche le menu principal et dirige l'utilisateur vers les différentes fonctionnalités.
-- `menu.py` : contient les fonctions d'affichage du menu principal et du sous-menu d'affichage des étudiants.
-- `etudiants.py` : gère les étudiants : ajout, vérification du matricule, affichage, recherches, appartenance à la liste et tri.
-- `notes.py` : gère la saisie des notes, le calcul de la moyenne et la génération du bulletin.
-- `statistiques.py` : module local destiné aux statistiques de la classe ; il n'est pas concerné par les parties 6 et 7.
+- `main.py` : c'est le fichier qui lance l'application.
+- `menu.py` : il contient le menu et la gestion des choix de l'utilisateur.
+- `etudiants.py` : il g?re les informations des ?tudiants et la liste.
+- `notes.py` : il g?re la saisie des notes, le calcul des moyennes et les bulletins.
+- `statistiques.py` : il calcule et affiche les statistiques de la classe.
 
-## 4. Prérequis
+## 4. Ce qu'il faut pour lancer le projet
 
-Python doit être installé sur l'ordinateur avant de lancer l'application.
+Il faut avoir Python install? sur l'ordinateur.
 
-Il est également recommandé d'utiliser un éditeur de texte comme Visual Studio Code pour consulter et modifier le code source.
+Un ?diteur comme VS Code peut aider pour ouvrir le projet, mais ce n'est pas obligatoire.
 
-## 5. Installation et lancement de l'application
+## 5. Comment lancer l'application
 
-1. Récupérer le dépôt depuis GitHub :
+1. T?l?charger ou cloner le projet.
+2. Ouvrir le dossier du projet dans VS Code.
+3. Ouvrir le terminal dans ce dossier.
+4. Lancer la commande :
 
-   ```bash
-   git clone https://github.com/ulysseferlindacosta-glitch/Projet_fil_rouge_python1.git
-   ```
+```bash
+python main.py
+```
 
-2. Ouvrir le dossier du projet :
+Sur Windows, si `python` ne marche pas, on peut aussi essayer :
 
-   ```bash
-   cd Projet_fil_rouge_python1
-   ```
+```bash
+py main.py
+```
 
-3. Ouvrir un terminal dans ce dossier.
+## 6. Captures d'?cran
 
-4. Lancer l'application avec Python :
-
-   ```bash
-   python main.py
-   ```
-
-   Sous Windows, si la commande `python` ne fonctionne pas, il est possible d'utiliser :
-
-   ```bash
-   py main.py
-   ```
-
-## 6. Fonctionnalités de l'application
-
-Les fonctionnalités réalisées dans les parties 1 à 7 sont les suivantes :
-
-- **Enregistrement des étudiants** : saisie du matricule, du nom, du prénom, de l'âge et de la filière, avec contrôle du matricule unique et de l'âge.
-- **Gestion des informations** : affichage des informations principales d'un étudiant.
-- **Gestion des filières** : utilisation des filières GELO, SRT et DevWeb.
-- **Gestion de la liste des étudiants** : affichage de la liste complète, comptage des étudiants et affichage d'un étudiant par indice.
-- **Recherche et tri** : recherche par matricule, vérification de l'appartenance et tri selon plusieurs critères.
-- **Saisie et gestion des notes** : saisie des notes en Python, Mathématiques et Anglais, avec vérification que chaque note est comprise entre 0 et 20 inclus et possibilité de corriger une saisie invalide.
-- **Calcul des moyennes** : calcul automatique de la moyenne des trois matières avec la formule `(Python + Mathématiques + Anglais) / 3`.
-- **Génération des bulletins** : recherche d'un étudiant par matricule, affichage de ses informations, de ses trois notes et de sa moyenne générale.
-- **Décisions ADMIS / AJOURNÉ** : l'étudiant est déclaré ADMIS si sa moyenne est supérieure ou égale à 10/20, sinon AJOURNÉ.
-
-Un bulletin ne peut pas être généré si les notes de l'étudiant ne sont pas encore enregistrées.
-
-## 7. Captures d'écran de l'application
-
-Les emplacements ci-dessous sont réservés aux futures captures d'écran. Le dossier `captures` et les images doivent être ajoutés manuellement.
+Les images ci-dessous correspondent aux emplacements pr?vus pour les captures d'?cran du projet.
 
 ### Affichage du menu principal
 
 ![Affichage du menu principal](captures/menu_principal.png)
 
-### Ajout d'un étudiant
+### Ajout d'un ?tudiant
 
-![Ajout d'un étudiant](captures/ajout_etudiant.png)
+![Ajout d'un ?tudiant](captures/ajout_etudiant.png)
 
-### Affichage de la liste des étudiants
+### Affichage de la liste des ?tudiants
 
-![Affichage de la liste des étudiants](captures/liste_etudiants.png)
+![Affichage de la liste des ?tudiants](captures/liste_etudiants.png)
 
-### Recherche d'un étudiant
+### Recherche d'un ?tudiant
 
-![Recherche d'un étudiant](captures/recherche_etudiant.png)
+![Recherche d'un ?tudiant](captures/recherche_etudiant.png)
 
 ### Saisie des notes
 
@@ -101,16 +79,16 @@ Les emplacements ci-dessous sont réservés aux futures captures d'écran. Le do
 
 ![Calcul de la moyenne](captures/calcul_moyenne.png)
 
-### Génération du bulletin
+### G?n?ration du bulletin
 
-![Génération du bulletin](captures/bulletin.png)
+![G?n?ration du bulletin](captures/bulletin.png)
 
-### Affichage de la décision ADMIS / AJOURNÉ
+### Affichage de la d?cision ADMIS / AJOURN?
 
-![Affichage de la décision ADMIS / AJOURNÉ](captures/decision_admis_ajourne.png)
+![Affichage de la d?cision ADMIS / AJOURN?](captures/decision_admis_ajourne.png)
 
-## 8. Auteur
+## 7. Auteur
 
-**MAGANGA DACOSTA Ulysse Ferlin**
+MAGANGA DACOSTA Ulysse Ferlin
 
-Projet réalisé dans le cadre du Projet Fil Rouge Python 1.
+Projet Fil Rouge Python 1
