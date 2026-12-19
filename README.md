@@ -14,7 +14,7 @@ Le programme permet de faire les actions suivantes :
 - Afficher la liste des ?tudiants.
 - Rechercher un ?tudiant avec son matricule.
 - G?rer les fili?res (GELO, SRT, DevWeb).
-- G?rer les listes d'?tudiants (nombre, affichage par indice, v?rification, tri).
+- G?rer la liste des ?tudiants (nombre, affichage par indice, v?rification, tri).
 - Enregistrer les notes d'un ?tudiant.
 - Calculer la moyenne d'un ?tudiant.
 - G?n?rer le bulletin d'un ?tudiant avec la d?cision (admis ou ajourn?).
@@ -23,7 +23,7 @@ Le programme permet de faire les actions suivantes :
 ## 3. Les fichiers du projet
 
 - `main.py` : c'est le fichier qui lance l'application.
-- `menu.py` : il contient le menu et la gestion des choix de l'utilisateur.
+- `menu.py` : il contient le menu et g?re les choix de l'utilisateur.
 - `etudiants.py` : il g?re les informations des ?tudiants et la liste.
 - `notes.py` : il g?re la saisie des notes, le calcul des moyennes et les bulletins.
 - `statistiques.py` : il calcule et affiche les statistiques de la classe.
@@ -32,7 +32,7 @@ Le programme permet de faire les actions suivantes :
 
 Il faut avoir Python install? sur l'ordinateur.
 
-Un ?diteur comme VS Code peut aider pour ouvrir le projet, mais ce n'est pas obligatoire.
+Un ?diteur comme VS Code peut aider ? ouvrir le projet, mais ce n'est pas obligatoire.
 
 ## 5. Comment lancer l'application
 
@@ -45,7 +45,7 @@ Un ?diteur comme VS Code peut aider pour ouvrir le projet, mais ce n'est pas obl
 python main.py
 ```
 
-Sur Windows, si `python` ne marche pas, on peut aussi essayer :
+Sur Windows, si la commande `python` ne fonctionne pas, on peut aussi essayer :
 
 ```bash
 py main.py
