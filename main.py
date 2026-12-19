@@ -10,6 +10,7 @@ from etudiants import (
 )
 from menu import afficher_menu, afficher_sous_menu_affichage
 from notes import generer_bulletin, saisir_notes
+from statistiques import statistiques_classe
 
 
 def gerer_affichage():
@@ -33,8 +34,8 @@ def gerer_affichage():
 
 
 def main():
-    print("Bienvenue dans l'application de gestion des étudiants.")
-    print("Enregistrement du premier étudiant :")
+    print("Bienvenue dans l'application de gestion des ?tudiants.")
+    print("Enregistrement du premier ?tudiant :")
     ajouter_etudiant()
 
     while True:
@@ -51,7 +52,7 @@ def main():
         elif choix == "5":
             generer_bulletin()
         elif choix == "6":
-            print("Fonctionnalité à venir.")
+            statistiques_classe()
         elif choix == "7":
             print("Au revoir !")
             break
