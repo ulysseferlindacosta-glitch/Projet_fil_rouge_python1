@@ -78,7 +78,7 @@ Les images ci-dessous correspondent aux emplacements pr?vus pour les captures d'
 
 ![Calcul de la moyenne](captures/calcul_moyenne.png)
 
-### G?n?ration du bulletin
+### Génération du bulletin
 
 ![G?n?ration du bulletin](captures/bulletin.png)
 
